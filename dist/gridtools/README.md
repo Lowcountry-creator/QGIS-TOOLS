@@ -23,7 +23,7 @@ Open **Command Prompt** (not PowerShell — the commands below are `cmd` syntax)
 
 ```bat
 mkdir C:\GIS & cd /d C:\GIS
-git clone -b claude/field-kit-v0.2.0 https://github.com/Lowcountry-creator/QGIS-TOOLS.git
+git clone https://github.com/Lowcountry-creator/QGIS-TOOLS.git
 ```
 
 That gives you:
@@ -38,7 +38,7 @@ C:\GIS\
 ```
 
 **No git?** Download
-<https://github.com/Lowcountry-creator/QGIS-TOOLS/archive/refs/heads/claude/field-kit-v0.2.0.zip>,
+<https://github.com/Lowcountry-creator/QGIS-TOOLS/archive/refs/heads/main.zip>,
 unzip it into that folder, and the plugin is in `dist\gridtools` inside.
 
 ## 2. Install into QGIS
