@@ -1,0 +1,20 @@
+[general]
+name=Field Kit
+qgisMinimumVersion=3.34
+description=Sheet grids for atlases, bulk clipping, and polygon editing tools that fill gaps, erase overlaps and align geometry.
+version=0.2.0
+author=Lowcountry-creator
+email=Lowcountry-creator@users.noreply.github.com
+
+about=A Processing provider for the jobs QGIS technically supports but makes tedious. Builds numbered atlas sheet grids sized from the paper and scale, renumbers them from position after you move them by hand, estimates sheet counts before you generate anything, clips many layers to one boundary in a single pass, builds right-of-way polygons from a centerline with independent left and right offsets, fills the slivers left between polygons that should share edges, erases overlaps by a rule you choose, snaps geometry to a reference layer and shows you exactly what moved, and closes dangling line ends.
+
+tracker=https://github.com/Lowcountry-creator/QGIS-TOOLS/issues
+repository=https://github.com/Lowcountry-creator/QGIS-TOOLS
+homepage=https://github.com/Lowcountry-creator/QGIS-TOOLS
+
+tags=processing,atlas,layout,grid,clip,editing,topology,right of way,civil
+
+category=Plugins
+experimental=True
+deprecated=False
+hasProcessingProvider=yes
