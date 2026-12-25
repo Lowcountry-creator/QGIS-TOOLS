@@ -99,6 +99,9 @@ few states where `ft` vs `ftUS` isn't a trap.
 
 ## Documentation
 
+- [`docs/guide/index.html`](docs/guide/index.html) — **the illustrated guide**:
+  what each tool does, drawn from real output, with worked workflows. Open it in
+  a browser, or read it at the link in the repo description
 - [`docs/TRY-IT.md`](docs/TRY-IT.md) — **the guided walkthrough**: install,
   check it loaded, run all nine tools on the sample data with expected results
 - [`docs/INSTALL.md`](docs/INSTALL.md) — install detail, customizing, calling

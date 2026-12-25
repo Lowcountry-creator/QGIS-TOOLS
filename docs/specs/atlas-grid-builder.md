@@ -84,9 +84,11 @@ is the unit people actually think in.
 | `SNAP_TO` | distance | 100 | For the snap mode — grid lines land on multiples of this |
 | `ORIGIN_X`, `ORIGIN_Y` | number | — | For the explicit mode |
 
-Centering matters more than it sounds: with a lower-left origin, a site that's
-1.1 cells wide produces two columns with the second nearly empty. Centering
-produces one, or two balanced ones.
+The anchor is not cosmetic, and neither mode is reliably better. On a site
+1.1 cells wide, a lower-left origin produces two columns with the second nearly
+empty, and centring produces one or two balanced ones. On the L-shaped sample
+site the reverse holds: lower-left gives 5 sheets and centred gives 8, because
+the shifted grid happens to line up with the leg. Run the estimator both ways.
 
 Snap-to-round exists so that regenerating the grid next month after the
 boundary changes slightly produces *the same sheets*, rather than shifting
